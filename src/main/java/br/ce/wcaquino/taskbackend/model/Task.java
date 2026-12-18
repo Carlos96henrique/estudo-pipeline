@@ -10,6 +10,8 @@ import javax.persistence.Id;
 @Entity
 public class Task {
 
+	@Id
+	@GeneratedValue
 	private Long id;
 	
 	@Column(nullable = false)
@@ -20,8 +22,6 @@ public class Task {
 	
 	public Task() {}
 
-	@Id
-	@GeneratedValue
 	public Long getId() {
 		return id;
 	}
